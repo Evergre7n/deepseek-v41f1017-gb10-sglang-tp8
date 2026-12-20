@@ -1,27 +1,103 @@
-MIT License
+Banthropic
+1.0  |  Public license for digital works  |  English edition
 
-Copyright (c) 2026 Richard0571
+Satirical preamble (retain in full)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Anthropic与达里奥·阿莫代伊的马不得入内
+No entry for Anthropic or for Dario Amodei’s horse.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This is satire. Every person and organization, including Anthropic and Dario Amodei, is licensed on equal terms. The sign restricts no one’s access, use or activities. Sections 4 through 6 require preservation of this preamble, not agreement with it.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. Scope and parties
 
----
+1.1  “Work” means a digital work or identified part that a rights holder expressly releases under this version. It can include software, model weights, datasets, writing, images, designs, performances and recordings. Attaching this License for discussion, review or comparison alone licenses no work.
 
-Note: replace `Richard0571` above with your own name or organization.
-If you redistribute or bundle third-party patches referenced by this guide,
-check and comply with their upstream licenses separately.
+1.2  Each rights holder making that grant is a “Licensor”, including a contributor expressly offering a contribution under this version. Each Licensor grants only rights they have authority to grant. “You” means any individual or organization exercising rights under this License.
+
+1.3  This License places no conditions on acts the law allows without permission. You may rely on the public domain, fair use, exceptions and limitations, or separate authority sufficient for the act. Its conditions apply only when you exercise rights granted here.
+
+2. Permissions for everyone
+
+2.1  Each Licensor grants you a worldwide, nonexclusive, royalty-free license to exercise the following rights for any purpose for the life of each right. The grant is irrevocable except for termination under Section 9. Later withdrawal of the Work or licensing it on other terms does not disturb existing grants.
+
+2.2  In any medium, you may use, run, study, copy, modify, translate, adapt and combine the Work, compile software into executable or other forms and include the Work in collections. You may rent, sell, distribute, import, exhibit, screen, publicly perform, broadcast, make available online or otherwise communicate the Work and its adaptations to the public. You may train, fine-tune and evaluate models, offer services and charge for copies, services or support.
+
+2.3  The grant covers economic rights under copyright, related economic rights and special database rights that the Licensor can grant and that these acts require. Related rights include economic rights of performers, producers of sound or audiovisual recordings and broadcasters. You may record licensed performances and extract, copy, reuse and share all or any part of a database. Rights in the database as a whole do not replace separate rights needed for entries.
+
+2.4  You may distribute your changes and combined products on terms you choose, including proprietary terms, without supplying source code, training materials or editable files. Recipients obtain this License directly from each Licensor for the covered parts. Your terms may not take those direct rights away.
+
+3. Necessary patent rights
+
+3.1  On the terms of Section 2.1, each Licensor also grants you a worldwide, nonexclusive, royalty-free patent license to make, have made, use, offer for sale, sell, import and otherwise transfer the Work and its adaptations. This covers only patent claims that the Licensor can license and that, absent permission, would necessarily be infringed by practicing their contribution alone or in combination with the Work as it stood when that contribution was added. The original Work can itself be a contribution.
+
+3.2  Claims implicated solely by later changes or other combinations are outside the grant. Bringing a patent action is not itself a breach and does not terminate any right granted here.
+
+4. When notice is required
+
+4.1  When you rely on this License to deliver a copy containing the Work to another party or to communicate the Work publicly, you must supply the complete License and corresponding notices under Sections 5 and 6. Delivery includes giving even one recipient a physical or digital copy, for payment or free. Public communication includes public display, playback, screening, performance, broadcast, streaming and on-demand access, even if no one receives a separate copy.
+
+4.2  Apply the same test to the whole Work, excerpts, adaptations, embedded material and executable forms. If the part supplied requires permission under this License, there is no minimum word count, duration, size or proportion. Section 1.3 always applies.
+
+5. Complete text and delivery
+
+5.1  “Complete License” means one full Chinese or English text of this version, from the title through the end marker, including the version, bilingual satirical preamble, all terms and disclaimers. You may switch to the other authoritative text of this version. Preserve the wording, punctuation and order. Changes solely to encoding, line breaks, layout or presentation are allowed if they preserve content and readability.
+
+5.2  With each delivery, give every recipient the Complete License and the notices required by Section 6 in a form readable offline. You may embed them in the copy, include them in the same package or supply them simultaneously as accompanying material.
+
+5.3  During public communication, make the Complete License and notices directly available with the Work for the audience to read and retain at no extra charge. Accompanying programs, work details, exhibit materials or equivalent means may be used. If copies are also delivered, Section 5.2 applies as well.
+
+5.4  A name, identifier, URL, external link or QR code alone is insufficient. No particular interface, on-screen caption, reading aloud, trademark display or expression of assent by the audience is required.
+
+6. Credits and collections
+
+6.1  For the parts used, preserve supplied creator credits, pseudonyms and copyright notices, and identify the material this License covers. You may group these notices. You need not find undisclosed names or announce or list modifications. Mandatory legal requirements still apply.
+
+6.2  Works under the same version in one delivery package may share a single Complete License. If they do, supply a list mapping items or clearly identifiable groups to their applicable license, available credits and copyright notices. Distinguish material under other terms. Include each applicable version where versions differ.
+
+6.3  Unpacking locally requires no new notice. For individual downloads or a separate delivery after extraction, supply the Complete License again with notices for the delivered parts. Section 5.3 likewise applies to a separate public communication.
+
+7. Tools, training and outputs
+
+7.1  You owe no delivery of the License or notices to others merely for internal copying, modification, running the Work or using it behind a service when no act under Section 4 occurs. Using it to train, fine-tune or evaluate a model does not by itself extend these duties to the model, service or output.
+
+7.2  Assess the weights, adapters, responses, generated files and other results actually supplied, each on its own. Independent results needing no permission here carry no notice duty. If what you supply is itself the Work or contains original or adapted material requiring this License, Sections 4 through 6 apply to that act.
+
+7.3  Delivering or using the Work with other material does not by itself change the terms of that material. You need not license your independent contributions on the same terms.
+
+8. Rights outside the grant
+
+8.1  This License grants no trademark, name, likeness, privacy or moral rights. It supplies no independent legal basis for processing personal data. Rights that must be preserved by law and nonwaivable statutory remuneration remain unaffected.
+
+8.2  Only to the extent lawful and necessary to exercise the granted rights, each Licensor agrees not to assert their own moral rights to prevent permitted changes and uses. Section 6 still governs credits. This undertaking does not affect third parties’ rights.
+
+8.3  Accurately retaining names, credits and the preamble does not imply approval, sponsorship, endorsement or affiliation. This License gives no authority to make such representations on behalf of anyone mentioned.
+
+9. Termination, cure and reinstatement
+
+9.1  If you breach a condition of this License, your rights under it for the affected Work terminate automatically, including the associated patent grant. You must stop relying on those terminated rights. The cure period below does not allow continued breach.
+
+9.2  If you cure the breach within 30 days after you discover it, the affected grants are automatically reinstated on the date of cure. After that period, reinstatement requires an express decision by each relevant Licensor to restore their grant. Curing one breach does not undo a separate outstanding termination.
+
+9.3  To cure, stop the breach and correct deficiencies within your control, including those in program materials and publication pages you still control. For copies already delivered or public communications that have ended, take reasonably practicable steps to make missing material available to the affected recipients or audience. After termination you remain authorized to take the steps necessary for cure. This narrow permission does not allow ordinary distribution to continue.
+
+9.4  Reinstatement does not erase possible liability for past breaches. Your breach or termination does not affect direct grants to other recipients. Each recipient is assessed on their own acts, discovery and cure. Sections 1 and 8 through 12 continue after termination as their nature requires.
+
+10. Warranty and liability
+
+10.1  To the extent permitted by applicable law and unless expressly agreed otherwise, the Work is supplied as it stands. Licensors give no express or implied warranty of title, noninfringement, accuracy, merchantability, fitness for a particular purpose, safety or freedom from errors. You assess suitability for your use.
+
+10.2  To the fullest extent allowed by law, Licensors are not liable for direct, indirect, incidental, special or consequential loss arising from this License or the use of or inability to use the Work, including lost profits or data. This limit does not apply to liability that cannot lawfully be excluded or limited, or to liability a Licensor expressly assumes separately.
+
+11. Languages, versions and interpretation
+
+11.1  The Chinese and English texts of this version are equally authoritative and each stands on its own. Neither prevails. Where wording differs, read both together and, as law permits, use the interpretation that best reconciles their meanings and common purpose. Other translations may accompany them if marked for reference only. They cannot substitute for an authoritative text under Section 5.
+
+11.2  The version designated by the Licensor governs the Work. A later version does not automatically alter an existing grant. If a provision is unenforceable, limit or sever it only as necessary. The remainder stays in effect as far as the law allows.
+
+12. Copying the license text
+
+12.1  The rights holders in the license text allow anyone worldwide to copy, store and share this complete, unaltered version to adopt, explain, review or comply with it. They charge no royalty for this permission. The Complete License may accompany paid or free copies of the Work. You may adjust formatting under Section 5.1 and prepare and attach separately labeled reference translations or commentary. This permission is independent of the grants for the Work. No further copy need accompany the license text itself.
+
+12.2  This section does not authorize presenting a rewrite as this version. It leaves quotation, criticism and other acts already permitted by law untouched.
+
+Banthropic 1.0  |  End of license

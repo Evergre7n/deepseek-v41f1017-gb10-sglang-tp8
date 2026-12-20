@@ -1,3 +1,17 @@
+# deepseek-v41f1017-gb10-sglang-tp8 · Banthropic 1.0
+
+Copyright (c) 2026 Richard0571
+
+权利人将本仓库原创的部署手册、环境示例、启动及运维脚本和内存哨兵按 **Banthropic 1.0** 授权。保留 Richard0571、suwen 和 Evergreen長青 的原有署名。第三方启动器、推理引擎、镜像、模型权重及引用的上游内容仍适用各自的条款。
+
+分发时，请连同原有署名和版权声明，随附一份完整的[中文](LICENSE.zh-CN.txt)或[英文](LICENSE)许可。此前已按 MIT 授出的权利继续有效。
+
+The rights holders license the original deployment guide, environment examples, startup and operations scripts and memory guard in this repository under **Banthropic 1.0**. Retain the existing credits to Richard0571, suwen and Evergreen長青. Third-party launchers, engines, images, model weights and upstream material retain their own terms.
+
+When distributing covered material, include the complete [English](LICENSE) or [Chinese](LICENSE.zh-CN.txt) text with the existing credits and copyright notices. Previously granted MIT rights remain in effect.
+
+---
+
 # 第三方归属
 
 本手册描述的运行时主要来自：

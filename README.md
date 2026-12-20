@@ -45,4 +45,4 @@
 
 ## LICENSE / NOTICE
 
-见 [LICENSE](LICENSE) 与 [NOTICE.md](NOTICE.md)。文档内容按原许可证发布；上游 knapcio 启动器与 SGLang 分别遵循其各自许可证。
+原创部署手册、配置示例及脚本采用 [Banthropic 1.0](LICENSE.zh-CN.txt)（[English](LICENSE)）。署名及第三方归属见 [NOTICE.md](NOTICE.md)。上游 knapcio 启动器与 SGLang 分别遵循其各自许可证。
